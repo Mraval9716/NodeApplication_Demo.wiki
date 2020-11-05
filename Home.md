@@ -1,0 +1,1 @@
+Hi,Welcome to Food_Ordering_System demo. It is an app created to help people order online in this COVID situation.
